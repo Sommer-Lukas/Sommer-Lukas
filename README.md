@@ -4,6 +4,10 @@
   Dual Student @ Nokia &nbsp;·&nbsp; Computer Science @ TH Nuremberg &nbsp;·&nbsp; Formula Student
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sommer-lukas/">LinkedIn</a>
+</p>
+
 ---
 
 ## About
@@ -47,7 +51,7 @@ A mesh of independent nodes each hold a local SQLite FTS5 index. Queries propaga
 
 **Visual automata workbench — build, simulate, and test DFA, NFA, PDA, and Turing Machines in the browser.**
 
-<img src="https://i.icoziv.workers.dev/icons?i=javascript,typescript,html,css,azure,vercel" />
+<img src="https://i.icoziv.workers.dev/icons?i=javascript,typescript,azure,githubactions" />
 
 Grew out of preparing tutor materials for Theoretical Informatics — the tool I wished existed when I was learning this stuff. Features an interactive canvas editor, step-by-step simulation with PDA stack and TM tape visualization, batch test runner with expected accept/reject checks, a rule-based structural validator, and local persistence in browser storage.
 
@@ -59,7 +63,7 @@ Grew out of preparing tutor materials for Theoretical Informatics — the tool I
 
 **Multi-agent clinical decision support — from 8 hours of prep to 8 minutes.**
 
-<img src="https://i.icoziv.workers.dev/icons?i=python,fastapi,vuejs,postgresql,vercel,googlegemini,langchain" />
+<img src="https://i.icoziv.workers.dev/icons?i=python,fastapi,vuejs,postgresql,vercel,googlegemini" />
 
 Built for the AI Agent Olympics Hackathon (Lablab.ai — Google DeepMind track). Preparing a breast cancer case for a multidisciplinary tumor board takes eight hours of manual work. OncoBoard.ai runs a coordinated pipeline of agents — radiology interpretation, pathology summary, NCCN/ESMO guideline matching, clinical trial search, past case retrieval — that produces the same structured output in under 8 minutes. Clinicians make every decision; the agents remove the busywork.
 
@@ -71,26 +75,29 @@ During the board, a transcript agent captures decisions as they form. A RAG-back
 
 ## Tech Stack
 
-**Languages**
-<img src="https://i.icoziv.workers.dev/icons?i=c,cpp,python,bash" />
-
-**Frontend**
-<img src="https://i.icoziv.workers.dev/icons?i=vuejs,javascript,typescript,html,css" />
-
-**Backend**
-<img src="https://i.icoziv.workers.dev/icons?i=fastapi,flask" />
-
-**Cloud & Infra**
-<img src="https://i.icoziv.workers.dev/icons?i=docker,azure,vercel,linux,git,github,jupyter,ubuntu" />
-
-**Data & AI**
-<img src="https://i.icoziv.workers.dev/icons?i=sqlite,postgresql,pandas,tensorflow,numpy" />
-
-**Agentic Tooling**
-<img src="https://i.icoziv.workers.dev/icons?i=googlegemini,claude" />
-
----
-
-## Get in Touch
-
-- LinkedIn: [linkedin.com/in/sommer-lukas](https://www.linkedin.com/in/sommer-lukas/)
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://i.icoziv.workers.dev/icons?i=c,cpp,python,bash" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://i.icoziv.workers.dev/icons?i=vuejs,javascript,typescript,html,css" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://i.icoziv.workers.dev/icons?i=fastapi,flask" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud & Infra</b></td>
+    <td><img src="https://i.icoziv.workers.dev/icons?i=docker,azure,vercel,linux,git,github,ubuntu" /></td>
+  </tr>
+  <tr>
+    <td><b>Data & AI</b></td>
+    <td><img src="https://i.icoziv.workers.dev/icons?i=sqlite,postgresql,pandas,tensorflow,numpy" /></td>
+  </tr>
+  <tr>
+    <td><b>Agentic Tooling</b></td>
+    <td><img src="https://i.icoziv.workers.dev/icons?i=googlegemini,claude" /></td>
+  </tr>
+</table>
