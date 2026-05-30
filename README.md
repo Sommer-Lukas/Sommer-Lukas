@@ -51,11 +51,11 @@ A mesh of independent nodes each hold a local SQLite FTS5 index. Queries propaga
 
 **Visual automata workbench — build, simulate, and test DFA, NFA, PDA, and Turing Machines in the browser.**
 
-<img src="https://i.icoziv.workers.dev/icons?i=javascript,typescript,azure,githubactions" />
+<img src="https://i.icoziv.workers.dev/icons?i=vuejs,typescript,azure,githubactions" />
 
 Grew out of preparing tutor materials for Theoretical Informatics — the tool I wished existed when I was learning this stuff. Features an interactive canvas editor, step-by-step simulation with PDA stack and TM tape visualization, batch test runner with expected accept/reject checks, a rule-based structural validator, and local persistence in browser storage.
 
-[Live demo](https://www.stateflow.top) &nbsp;·&nbsp; Deployed on Azure Static Web Apps
+[Live demo](https://www.stateflow.top) &nbsp;·&nbsp; [Repository](https://github.com/Sommer-Lukas/ti-tutor) &nbsp;·&nbsp; Deployed on Azure Static Web Apps
 
 ---
 
@@ -69,7 +69,7 @@ Built for the AI Agent Olympics Hackathon (Lablab.ai — Google DeepMind track).
 
 During the board, a transcript agent captures decisions as they form. A RAG-backed chat lets clinicians ask plain-language questions grounded strictly in the current patient's data — no hallucination, no treatment recommendations.
 
-[Live demo](https://onco-board-ai.vercel.app) &nbsp;·&nbsp; [Repository](https://github.com/RaneemK-commits/OncoBoard.ai)
+[Live demo](https://onco-board-ai.vercel.app) &nbsp;·&nbsp; [Repository](https://github.com/RaneemK-commits/OncoBoard.ai) &nbsp;·&nbsp; Deployed on Vercel
 
 ---
 
