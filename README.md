@@ -98,6 +98,6 @@ During the board, a transcript agent captures decisions as they form. A RAG-back
   </tr>
   <tr>
     <td><b>Agentic Tooling</b></td>
-    <td><img src="https://i.icoziv.workers.dev/icons?i=googlegemini,claude" /></td>
+    <td><img src="https://i.icoziv.workers.dev/icons?i=googlegemini,claudeai" /></td>
   </tr>
 </table>
